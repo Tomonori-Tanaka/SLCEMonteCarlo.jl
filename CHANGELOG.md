@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Maintenance — Julia 1.13 in the test matrix (2026-12-11)
+
+- The test-only JET bound is widened to `0.11, 0.12, 0.13` (JET 0.11 does not
+  install on Julia 1.13) and CI runs the test suite on Julia 1.12 and 1.13. The
+  suite passes unchanged on Julia 1.13.5.
+
 ### Changed — the displacement rows refuse `disp_scale ≠ 1`; two notes on known asymmetries (2026-11-15)
 
 - `TiledHamiltonian(model)` and `reduce_cell(crystal, model, …)` now check the model's
